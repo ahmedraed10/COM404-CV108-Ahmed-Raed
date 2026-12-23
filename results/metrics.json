@@ -1,0 +1,105 @@
+{
+  "plantvillage_test": {
+    "images": 2728,
+    "HSV + LBP + SVM": {
+      "correct": 2614,
+      "accuracy": 0.9582,
+      "macro_f1": 0.9509,
+      "recall": {
+        "Bacterial spot": 0.969,
+        "Early blight": 0.929,
+        "Late blight": 0.905,
+        "Leaf mold": 0.944,
+        "Septoria spot": 0.958,
+        "Spider mites": 0.925,
+        "Target spot": 0.948,
+        "Yellow curl virus": 0.985,
+        "Mosaic virus": 0.945,
+        "Healthy": 0.992
+      }
+    },
+    "MobileNetV2": {
+      "correct": 2656,
+      "accuracy": 0.9736,
+      "macro_f1": 0.9718,
+      "recall": {
+        "Bacterial spot": 0.969,
+        "Early blight": 0.904,
+        "Late blight": 0.965,
+        "Leaf mold": 0.972,
+        "Septoria spot": 0.992,
+        "Spider mites": 0.988,
+        "Target spot": 0.99,
+        "Yellow curl virus": 0.969,
+        "Mosaic virus": 0.982,
+        "Healthy": 1.0
+      }
+    }
+  },
+  "field_20": {
+    "images": 20,
+    "HSV + LBP + SVM": {
+      "correct": 2,
+      "accuracy": 0.1,
+      "macro_f1": 0.05,
+      "recall": {
+        "Bacterial spot": 0.0,
+        "Early blight": 0.0,
+        "Late blight": 0.0,
+        "Leaf mold": 0.0,
+        "Septoria spot": 0.0,
+        "Yellow curl virus": 0.667,
+        "Mosaic virus": 0.0,
+        "Healthy": 0.0
+      }
+    },
+    "MobileNetV2": {
+      "correct": 8,
+      "accuracy": 0.4,
+      "macro_f1": 0.2847,
+      "recall": {
+        "Bacterial spot": 0.333,
+        "Early blight": 1.0,
+        "Late blight": 0.667,
+        "Leaf mold": 0.0,
+        "Septoria spot": 0.5,
+        "Yellow curl virus": 0.333,
+        "Mosaic virus": 0.0,
+        "Healthy": 0.0
+      }
+    }
+  },
+  "field_all": {
+    "images": 51,
+    "HSV + LBP + SVM": {
+      "correct": 10,
+      "accuracy": 0.1961,
+      "macro_f1": 0.1416,
+      "recall": {
+        "Bacterial spot": 0.0,
+        "Early blight": 0.125,
+        "Late blight": 0.444,
+        "Leaf mold": 0.0,
+        "Septoria spot": 0.25,
+        "Yellow curl virus": 0.75,
+        "Mosaic virus": 0.0,
+        "Healthy": 0.0
+      }
+    },
+    "MobileNetV2": {
+      "correct": 19,
+      "accuracy": 0.3725,
+      "macro_f1": 0.2799,
+      "recall": {
+        "Bacterial spot": 0.2,
+        "Early blight": 1.0,
+        "Late blight": 0.444,
+        "Leaf mold": 0.0,
+        "Septoria spot": 0.5,
+        "Yellow curl virus": 0.25,
+        "Mosaic virus": 0.143,
+        "Healthy": 0.0
+      }
+    }
+  }
+}

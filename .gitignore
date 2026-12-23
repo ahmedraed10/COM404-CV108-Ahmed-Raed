@@ -1,0 +1,4 @@
+data/PlantVillage-Dataset/
+data/PlantDoc-Dataset/
+__pycache__/
+*.pyc
